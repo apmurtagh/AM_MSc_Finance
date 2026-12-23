@@ -120,6 +120,14 @@ The original dissertation and supporting datasets are not publicly distributed t
 
 The research summary does not reproduce the original licensed market-data series or third-party diagrams.
 
+## Related Academic Research
+
+**[MSc Data Science | Machine Learning and Model Evaluation](https://github.com/apmurtagh/AM_MSc_Data_Science)**
+
+My subsequent Data Science research extends my quantitative interests into machine learning, fraud analytics, explainable AI and predictive model evaluation.
+
+Together, the two research projects reflect a progression from understanding financial-market relationships to developing and evaluating data-driven models.
+
 ## Author
 
 **Andrew Murtagh**  
